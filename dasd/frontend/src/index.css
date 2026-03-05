@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #09090b;
+}
+
+code {
+    font-family: "JetBrains Mono", monospace;
+}
+
+@layer base {
+    :root {
+        --background: 240 10% 4%;
+        --foreground: 0 0% 98%;
+        --card: 240 6% 10%;
+        --card-foreground: 0 0% 98%;
+        --popover: 240 10% 4%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 0 0% 98%;
+        --primary-foreground: 240 6% 10%;
+        --secondary: 240 5% 18%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 240 5% 18%;
+        --muted-foreground: 240 5% 67%;
+        --accent: 240 5% 18%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 5% 18%;
+        --input: 240 5% 18%;
+        --ring: 0 0% 98%;
+        --chart-1: 221 83% 62%;
+        --chart-2: 160 84% 39%;
+        --chart-3: 37 92% 50%;
+        --chart-4: 354 77% 59%;
+        --chart-5: 264 67% 63%;
+        --radius: 0.5rem;
+    }
+    .dark {
+        --background: 240 10% 4%;
+        --foreground: 0 0% 98%;
+        --card: 240 6% 10%;
+        --card-foreground: 0 0% 98%;
+        --popover: 240 10% 4%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 0 0% 98%;
+        --primary-foreground: 240 6% 10%;
+        --secondary: 240 5% 18%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 240 5% 18%;
+        --muted-foreground: 240 5% 67%;
+        --accent: 240 5% 18%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 84% 60%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 5% 18%;
+        --input: 240 5% 18%;
+        --ring: 0 0% 98%;
+        --chart-1: 221 83% 62%;
+        --chart-2: 160 84% 39%;
+        --chart-3: 37 92% 50%;
+        --chart-4: 354 77% 59%;
+        --chart-5: 264 67% 63%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: "Manrope", sans-serif;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}

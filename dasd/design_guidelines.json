@@ -1,0 +1,170 @@
+{
+  "project_name": "Agency Command Center",
+  "design_philosophy": {
+    "theme": "Modern Dark SaaS",
+    "emotional_tone": "Professional, Efficient, Tactical, High-Contrast",
+    "archetype": "The Performance Pro",
+    "core_principles": [
+      "Data density with breathing room",
+      "Neon accents for status",
+      "Glassmorphism for context layers",
+      "Cardless or border-only containers"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Manrope",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "h4": "text-xl md:text-2xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground",
+      "tiny": "text-xs font-mono uppercase tracking-wider"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#09090b",
+      "popover_foreground": "#fafafa",
+      "primary": "#fafafa",
+      "primary_foreground": "#18181b",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#fafafa",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#fafafa"
+    },
+    "functional": {
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "info": "#3b82f6",
+      "danger": "#ef4444",
+      "brand_accent": "#6366f1"
+    }
+  },
+  "layout_strategies": {
+    "dashboard_grid": {
+      "type": "Bento Grid",
+      "classes": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "items": {
+        "summary_card": "col-span-12 md:col-span-4 lg:col-span-3",
+        "main_chart": "col-span-12 md:col-span-8 lg:col-span-9 row-span-2",
+        "list_feed": "col-span-12 md:col-span-4 lg:col-span-4 row-span-2",
+        "action_panel": "col-span-12 md:col-span-8 lg:col-span-8"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8",
+      "internal_card_padding": "p-6"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "flat_border",
+      "classes": "bg-card/50 border border-border/50 backdrop-blur-sm rounded-xl hover:border-border/80 transition-colors",
+      "guidelines": "Avoid heavy shadows. Use subtle borders and background opacity to create depth."
+    },
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 rounded-md font-medium transition-all active:scale-95",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2 rounded-md font-medium",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 rounded-md font-medium",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90 h-10 px-4 py-2 rounded-md font-medium"
+    },
+    "inputs": {
+      "style": "minimal",
+      "classes": "bg-input/50 border-input focus:ring-2 focus:ring-ring focus:border-input rounded-md h-10 px-3 text-sm placeholder:text-muted-foreground"
+    },
+    "tables": {
+      "style": "clean",
+      "classes": "w-full caption-bottom text-sm border-separate border-spacing-0",
+      "header_classes": "h-12 px-4 text-left align-middle font-medium text-muted-foreground [&:has([role=checkbox])]:pr-0 border-b border-border/50",
+      "row_classes": "border-b border-border/50 transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted",
+      "cell_classes": "p-4 align-middle [&:has([role=checkbox])]:pr-0"
+    },
+    "charts": {
+      "library": "recharts",
+      "theme": {
+        "tooltip_bg": "#18181b",
+        "tooltip_border": "#27272a",
+        "grid_stroke": "#27272a",
+        "axis_stroke": "#a1a1aa"
+      }
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-background/70 border-b border-border/50",
+    "gradients": {
+      "subtle_glow": "bg-gradient-to-tr from-primary/5 via-transparent to-transparent",
+      "active_border": "bg-gradient-to-r from-transparent via-primary/20 to-transparent"
+    },
+    "micro_interactions": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-200",
+      "click_press": "active:scale-95 transition-transform duration-100"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "stroke-width-1.5",
+    "usage": {
+      "dashboard": "LayoutDashboard",
+      "clients": "Users",
+      "domains": "Globe",
+      "hosting": "Server",
+      "payments": "CreditCard",
+      "income": "TrendingUp",
+      "expenses": "TrendingDown",
+      "reports": "FileSpreadsheet",
+      "backups": "Save",
+      "settings": "Settings",
+      "admin": "ShieldCheck",
+      "logout": "LogOut"
+    }
+  },
+  "accessibility": {
+    "contrast_check": "Ensure text-muted-foreground has at least 4.5:1 contrast against card backgrounds.",
+    "focus_visible": "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",
+    "aria_labels": "All icon-only buttons must have aria-label."
+  },
+  "instructions_to_main_agent": [
+    "Use 'Manrope' for all headings and 'Inter' for body text. Add the import to index.css.",
+    "Set the global background to #09090b (Zinc 950) in index.css.",
+    "Update tailwind.config.js with the provided color palette to ensure consistency.",
+    "Implement the Dashboard using a Bento Grid layout. Do not use a simple vertical stack.",
+    "Use Recharts for the analytics graphs (Income/Expense, Domain Expiry).",
+    "Ensure all forms (Login, Create Client, Add Payment) use react-hook-form and zod for validation.",
+    "For the 'Agency' feel, avoid generic borders. Use 'border-white/10' or 'border-zinc-800' for a subtle look.",
+    "The sidebar navigation should be sticky and use the glassmorphism effect.",
+    "Use 'sonner' for all notifications (payment success, error messages).",
+    "Do not use gradients for backgrounds, use them only for subtle borders or active states.",
+    "Ensure the 'Reports' page actually generates a downloadable Excel file (mock the function if needed, but UI must be there).",
+    "Maintain the Dark Mode aesthetic strictly. No white backgrounds for cards."
+  ],
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures or noise overlays are encouraged for the background.",
+    "All interactive elements MUST include data-testid attributes."
+  ]
+}
